@@ -1,0 +1,13 @@
+ByteCode:
+Topic: Gaming Console
+
+Aayushi Agarwal:
+	Snake Game
+Kuppa Mahithi:
+	Sudoku Generator and Solver
+Sri Hansika Chitturi:
+	Wordle(based on NYT Wordle)
+	game.c file
+	Makefile
+	ReadMe
+	
